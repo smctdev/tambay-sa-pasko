@@ -43,10 +43,10 @@ export default function Home() {
         const res = await fetch("/api/search?q=" + encodeURIComponent(term));
         const data = await res.json();
         if (mine !== seq.current) return;
-        if (!res.ok) { setError("Naay problema sa connection. Try again!"); setResults(null); return; }
+        if (!res.ok) { setError("Something went wrong. Try again!"); setResults(null); return; }
         setResults(data.results);
       } catch {
-        if (mine === seq.current) { setError("Naay problema sa connection. Try again!"); setResults(null); }
+        if (mine === seq.current) { setError("Something went wrong. Try again!"); setResults(null); }
       }
     }, 250);
     return () => clearTimeout(t);
@@ -137,7 +137,7 @@ export default function Home() {
           {error && <div className="msg err">{error}</div>}
 
           {!picked && results && results.length === 0 && (
-            <div className="msg">Wala nakit-i ang imong ngalan. Try a different spelling or ask the registration desk.</div>
+            <div className="msg">Name not found. Try a different spelling or ask the registration desk.</div>
           )}
 
           {!picked && results && results.length > 0 && (
