@@ -304,3 +304,10 @@ td.actions { white-space: nowrap; text-align: right; display: flex; gap: .4rem; 
   color: rgba(235, 230, 218, .78); margin-bottom: .35rem;
 }
 .reveal .mates-names { font-family: var(--font-body); font-weight: 500; font-size: 1.12rem; line-height: 1.5; color: var(--paper); overflow-wrap: anywhere; }
+/* "At your table" - names in 2 columns */
+.reveal .mates-list { list-style: none; columns: 2; column-gap: 1.2rem; text-align: left; margin-top: .3rem; }
+.reveal .mates-list.one { columns: 1; text-align: center; }
+.reveal .mates-list li {
+  break-inside: avoid; font-family: var(--font-body); font-weight: 500; font-size: 1.05rem; line-height: 1.35;
+  color: var(--paper); padding: .22rem 0; overflow-wrap: anywhere;
+}

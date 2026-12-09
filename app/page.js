@@ -161,7 +161,9 @@ export default function Home() {
               {mates && mates.length > 0 && (
                 <div className="mates">
                   <div className="mates-title">AT YOUR TABLE</div>
-                  <p className="mates-names">{mates.join(", ")}</p>
+                  <ul className={"mates-list" + (mates.length === 1 ? " one" : "")}>
+                    {mates.map((n) => <li key={n}>{n}</li>)}
+                  </ul>
                 </div>
               )}
               <button className="again" type="button" onClick={reset}>← Search again</button>
