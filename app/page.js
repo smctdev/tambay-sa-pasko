@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import SeatingViewer from "./SeatingViewer";
 
 const COLORS = ["#b3141f", "#c8ff2e", "#1d4a33", "#ff4fd8", "#ebe6da"];
 
@@ -166,6 +167,7 @@ export default function Home() {
                   </ul>
                 </div>
               )}
+               <SeatingViewer src="/images/seating-arrangement.png" />
               <button className="again" type="button" onClick={reset}>← Search again</button>
             </div>
           )}
