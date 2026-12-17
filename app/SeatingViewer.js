@@ -10,7 +10,7 @@ const MAX_ZOOM = 6; // how far you can zoom in, relative to "fit the whole pictu
 //   Phone : pinch = zoom · drag = move · double-tap = zoom in / back
 //   Keys  : + / - = zoom · 0 = fit · Esc = close
 //   src   = the image inside the /public folder, e.g. "/seating-plan.png"
-export default function SeatingViewer({ src = "/seating-plan.png", label = "VIEW SEATING ARRANGEMENT", alt = "Seating arrangement" }) {
+export default function SeatingViewer({ src = "/seating-plan.png", label = "VIEW TABLE ARRANGEMENT", alt = "Seating arrangement" }) {
   const [open, setOpen] = useState(false);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 }); // picture position (x, y) and scale (k)
   const [ready, setReady] = useState(false);
